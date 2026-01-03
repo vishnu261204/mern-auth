@@ -22,7 +22,7 @@ const Login = () => {
                     name,
                     email,
                     password
-                })
+                },{ withCredentials: true })
                 if(data.success){
                     setIsloggedin(true);
                     GetUserData();
@@ -34,7 +34,7 @@ const Login = () => {
                     const {data} =await axios.post(`${backendUrl}/api/auth/login`, {
                     email,
                     password
-                })
+                },{ withCredentials: true })
                 if(data.success){
                     setIsloggedin(true);
                     GetUserData();

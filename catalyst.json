@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "targets": [
+      "auth_api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}
